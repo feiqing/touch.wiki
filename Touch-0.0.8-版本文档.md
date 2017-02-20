@@ -119,7 +119,7 @@
     - String -> Date("yyyy-MM-DD HH:MM:SS")
     - 以及 json字符串 -> JavaObject
 除非在一些特殊情况下, 如**String -> Calender**, 需要我们手动开发一个`Converter`并配置到web.xml中.
-样例在我的测试用例代码中有(http://gitlab.vdian.net/zhujifang/touch/tree/master).
+样例在我的测试用例代码中有(https://github.com/feiqing/Touch/blob/master/src/main/java/com/vdian/touch/converter/DateConverter.java).
 
 ---
 ## 未来
